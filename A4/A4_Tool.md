@@ -1,3 +1,6 @@
+
+<p align="center"> <img src="images/cover.png" alt="A4: Tool - 41934 Advanced Building Information Modeling (BIM) - Automatic Naming of Structural Elements from IFC Models Using a Gridline Convention" width="600"> </p>
+
 # Introduction
 
 Structural engineers need a name for every structural element in a
@@ -214,7 +217,7 @@ elements that start and end exactly on gridlines keep the original name.
 
 # Conclusion
 
-This report presented a gridline-based naming convention and a tool that
+This assignment presented a gridline-based naming convention and a tool that
 generates the names automatically from an IFC model. The prototype can
 extract the coordinates and geometry of beams, columns and gridlines,
 which is the first step, but the naming itself is not yet implemented.
