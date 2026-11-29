@@ -12,7 +12,7 @@ import ifcopenshell.guid
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from window_count.src.main import analyse
+from get_line_geomtry.src.main import analyse
 from runall import run_analyses, save_result
 
 
