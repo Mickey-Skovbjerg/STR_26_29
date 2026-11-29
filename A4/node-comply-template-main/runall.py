@@ -4,10 +4,10 @@ import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 
-from window_count.src.main import analyse as count_windows
+from get_line_geomtry.src.main import get_line_geometry
 from settings import MODEL_PATH
 
-ANALYSES = {"window_count": count_windows}
+ANALYSES = {"beam_line_geometry": get_line_geometry(MODEL_PATH, 'IfcBeam'), "column_line_geometry": get_line_geometry(MODEL_PATH, 'IfcColumn')}
 
 
 def save_result(result, results_dir):
