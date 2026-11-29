@@ -13,5 +13,3 @@ The function can be found in the jupyter notebook file 'functions.ipynb'. An exa
 
 
 
-
-**Introduction**
