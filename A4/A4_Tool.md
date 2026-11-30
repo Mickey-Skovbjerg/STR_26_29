@@ -3,7 +3,7 @@
 
 # Tool
 
-The tool is used to find the beam and column geometry from an IFC file. The function takes as input, the ifc model `model`, and the `ifc_type`, that can be either `IfcBeam` or `IfcColumn`. The outputs are the `element_centers`, `element_starts` and `element_ends`, which are [x, y, z] coordinates in the global coordinate system.
+The tool is used to find the beam and column geometry from an IFC file. The function takes as input, the ifc model `model`, and the `ifc_type`, that can be either `IfcBeam` or `IfcColumn`. The outputs are the `element_centers`, `element_starts` and `element_ends`, which are [x, y, z] coordinates in the global coordinate system. Suggestions on further development of the tool is given in the bottom of this file.
 
 
 
