@@ -130,54 +130,56 @@ This project showed me that something that looks simple, like naming a beam acco
 The course also changed my view of BIM. I started out thinking it was about learning a program, and I ended up understanding that the real value lies in how the information is stored and can be used. Even if I do not work with OpenBIM every day as a structural engineer, I now see more clearly where code can save time and reduce errors.
 
 
-## Reflection 3: [Name 3]
+## Reflection 3: Mickey
 
 ### 1. Your learning experience for the concept you focused on
 
 **Level at the beginning and end of the course**
 
 | | Level at start | Level at end |
-| --- | --- | --- |
-| [Concept] | [e.g. 1 / 5] | [e.g. 4 / 5] |
+| IFC element extraction | 1 / 5 | 4 / 5 |
+| Python programming | 4 / 5 | 4 / 5 |
+| IFC property handling | 1 / 5 | 2 / 5 |
 
-[Short explanation of why you placed yourself at these levels.]
+- The element extraction and just generally working with IFC is better than in the beginning, but there are still a lot of parameters that does not make sense. Element extraction is clear how to do though.
+- My python programming is not better than before. Handling IFC notation, input/output formats and so on were the challenging part of the project.
 
 **What do you still need to learn?**
 
-- [point]
-- [point]
+- Still need to understand how the IFC geometry works. If we were to keep working with this, we should understand better how the grids could be linked up to the beam/column geometry to correctly name the individual elements.
+- I still need to learn which informations would be interesting to work with.
 
 **How might you use OpenBIM in the future?**
 
-[text]
+Maybe it could be interesting if there was a little more structure to the way the outputs are handled. But maybe it is also a steep learning curve to use the .json file format of sharing things. Could be interesting if we had more time and actually could implement some interesting complex coding to the ifc input.
 
 ### 2. Your process of developing the tutorial
 
 **Did the course help you answer or define questions you might need later for your thesis?**
 
-[text]
+Maybe not, but as an introduction to the 'python in BIM' aspect, I got a clearer understanding of how it can be used. Now I know what kind of information can be extracted from an IFC model.
 
 **Would you have preferred less choice in the use cases?**
 
-[text]
+I don't think we had options for use cases, I think we just had a free choice of what we wanted to investigate. Maybe it would be good to have a use case to optimize with a tool.
 
 **Was the number of tools OK? Should there be more or fewer, and which would you leave out?**
 
-[text]
+The number of tools were okay i guess.
 
 ### 3. Your future for Advanced use of OpenBIM
 
 **Are you likely to use OpenBIM tools in your thesis?**
 
-[text]
+Maybe, I don't know how it will help me with what I want to write about.
 
 **Are you likely to use OpenBIM tools in your professional life in the next 10 years?**
 
-[text]
+Could be nice, I like working with programming. However I doubt it would be used in practice.
 
 ### 4. Wrap-up
 
-[Conclude your journey through A1–A5.]
+Could be nice if there were more exercises on IFC programming. Instead of examples, having exercises would be nice. I would have preferred to start with the tool earlier, as this would make for more interesting results.
 
 ---
 
@@ -185,24 +187,22 @@ The course also changed my view of BIM. I started out thinking it was about lear
 
 **Did the tool address the use case you identified?**
 
-[text, summarising the peer feedback]
+Yes, the tool correctly extracted the beam and column coordinates from the ifc model, and gave us the output. Through some experimentation, it was also possible to plot this in a 3D graph and see that the geometry was correct. But there is still some work to do, to make the automatic naming script. Such as finding the gridline that each beam and column is connected to, and how the elements should be named in the grid.
 
 **At which stage does the tool work in Advanced Building Design?**
 
 | Stage | Applicable? | Comment |
 | --- | --- | --- |
-| A | [yes / no] | [comment] |
-| B | [yes / no] | [comment] |
-| C | [yes / no] | [comment] |
-| D | [yes / no] | [comment] |
+| A | no | In the beginning, there might not be a structure model with beams and columns |
+| B | yes | The tool can be used all through the rest of the project |
+| C | yes | Same as above |
+| D | yes | Same as above |
 
 **Main points from the feedback**
 
-- [point]
-- [point]
-- [point]
+- Our concept was good, but we should think about incorporating the other tools in our tool, or at least think about how it might be used together with the other tools.
 
 **What we would change based on the feedback**
 
-- [point]
-- [point]
+- We actually did change how the function was implemented.
+- Before we defined the IFC model inside the function, but now we changed it to take the ifc model as input instead of the file path to the ifc file.
