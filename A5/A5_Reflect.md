@@ -14,7 +14,7 @@ This is the reflection of the individual group members of group 29. The reflecti
 | Member | Studentnumber | Section |
 | --- | --- | --- |
 | Rasmus | s223669 | [Reflection 1](#reflection-1-name-1) |
-| [Name 2] | [Studentnumber] | [Reflection 2](#reflection-2-name-2) |
+| Yusuf | s230596 | [Reflection 2](#reflection-2-name-2) |
 | [Name 3] | [Studentnumber] | [Reflection 3](#reflection-3-name-3) |
 
 
