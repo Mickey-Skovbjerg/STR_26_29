@@ -1,7 +1,7 @@
 # A5: Reflect – Group 29
 
 > Course 41934 Advanced Building Information Modeling, 2026
-> Focus area: [focus area name]
+> Focus area: Get line geometry and placement of beams and columns
 
 ## Introduction
 
@@ -13,7 +13,7 @@ This is the reflection of the individual group members of group 29. The reflecti
 | --- | --- | --- |
 | Rasmus | s223669 | [Reflection 1](#reflection-1-name-1) |
 | Yusuf | s230596 | [Reflection 2](#reflection-2-name-2) |
-| [Name 3] | [Studentnumber] | [Reflection 3](#reflection-3-name-3) |
+| Mickey | s215293 | [Reflection 3](#reflection-3-name-3) |
 
 
 # Individual reflections
