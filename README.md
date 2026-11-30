@@ -1,5 +1,5 @@
 # STR_26_29
-This github presents the work of Group 29 in course 41934 Advanced Building Information Modeling. It consists of three assignments that together form one project: a tool that supports structural engineers in naming structural elements and their acompanying calculation files during vertical load distribution of a building. Names are generated automatically from each element's position on the grid, its type, and its material.
+This repository contains the work of Group 29 in course 41934 Advanced Building Information Modeling (2026). It consists of five assignments that together form a single project, including a tool that helps structural engineers name structural elements and their associated calculation files during vertical load distribution. Names are generated automatically from each element's gridline position, type, and material.
 
 ## [A1: Forensic BIM](./A1)
 In the first assignment, we became familiar with the core concepts of OpenBIM. The assignment describes our focus area, the issue we identified, and a possible solution.
@@ -13,3 +13,5 @@ In the third assignment, we had to teach a subject that we found interesting reg
 ## [A4: Tool](./A4)
 In the fourth assignment, we built the tool that we planned in A2. The tool automatically generates names for structural elements from an IFC model, using a gridline-based naming convention, which makes it easier to find structual elements and their acompanying calculations. It is written in Python, and it is applied to the IFC model of building #2602. The tool reads the IFC model and extracts the coordinates and orientation of beams, columns and gridlines, with the aim of naming each element by its position on the grid. The tool is not yet finished, so the assignment ends with a list of ideas for students who want to continue the work.
 
+## [A5: Reflect](./A5)
+In the fith and last assignment, we reflected on what we each have learned in this course.
