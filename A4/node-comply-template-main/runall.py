@@ -4,8 +4,13 @@ import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 
-from get_line_geomtry.src.main import get_line_geometry
+from get_line_geometry.src.main import get_line_geometry
 from settings import MODEL_PATH
+
+import ifcopenshell
+import ifcopenshell.geom
+import ifcopenshell.util.shape
+import numpy as np
 
 ANALYSES = {"beam_line_geometry": get_line_geometry(MODEL_PATH, 'IfcBeam'), "column_line_geometry": get_line_geometry(MODEL_PATH, 'IfcColumn')}
 
