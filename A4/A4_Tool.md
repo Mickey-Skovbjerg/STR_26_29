@@ -1,7 +1,7 @@
 
 <p align="center"> <img src="images/cover.png" alt="A4: Tool - 41934 Advanced Building Information Modeling (BIM) - Automatic Naming of Structural Elements from IFC Models Using a Gridline Convention" width="600"> </p>
 
-# Tool
+# Tool description
 
 The tool is used to find the beam and column geometry from an IFC file. The function takes as input, the ifc model `model`, and the `ifc_type`, that can be either `IfcBeam` or `IfcColumn`. The outputs are the `element_centers`, `element_starts` and `element_ends`, which are [x, y, z] coordinates in the global coordinate system. Suggestions on [Future development](#future-development) of the tool is given in the bottom of this file.
 
