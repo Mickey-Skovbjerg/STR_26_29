@@ -47,7 +47,7 @@ Maybe. If anything, the course sparked an interest in automating tasks that take
 
 **Would you have preferred less choice in the use cases?**
 
-No, I thought it was great that we were given so much freedom in choosing what to build a tool for. It made us look beyond the problems that typically come up in the OpenBIM world and think about the problems we actually encounter in our own work. Even though our tool may not be a typical OpenBIM tool, it still follows the same idea.
+No, I thought it was great that we were given so much freedom in choosing what to build a tool for. It made us look beyond the problems that typically come up in the OpenBIM world and think about the problems we also encounter in our own work. Even though our tool may not be a typical OpenBIM tool, it still follows the same idea.
 
 **Was the number of tools OK? Should there be more or fewer, and which would you leave out?**
 
