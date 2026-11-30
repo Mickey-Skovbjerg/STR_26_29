@@ -18,7 +18,7 @@ This is the reflection of the individual group members of group 29. The reflecti
 
 # Individual reflections
 
-## Reflection 1: [Name 1]
+## Reflection 1: [Rasmus]
 
 ### 1. Your learning experience for the concept you focused on
 
