@@ -17,11 +17,8 @@ This is the reflection of the individual group members of group 29. The reflecti
 | [Name 2] | [Studentnumber] | [Reflection 2](#reflection-2-name-2) |
 | [Name 3] | [Studentnumber] | [Reflection 3](#reflection-3-name-3) |
 
----
 
 # Individual reflections
-
----
 
 ## Reflection 1: [Name 1]
 
@@ -74,7 +71,6 @@ This is the reflection of the individual group members of group 29. The reflecti
 
 [Conclude your journey through A1–A5.]
 
----
 
 ## Reflection 2: [Name 2]
 
@@ -125,7 +121,6 @@ This is the reflection of the individual group members of group 29. The reflecti
 
 [Conclude your journey through A1–A5.]
 
----
 
 ## Reflection 3: [Name 3]
 
