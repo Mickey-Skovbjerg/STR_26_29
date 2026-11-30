@@ -43,18 +43,22 @@ does not write it back.
 
 ## Edit the analysis, not the runner
 
-Edit [window_count/src/main.py](window_count/src/main.py).
-The starting `analyse(model)` counts
-`IfcWindow` instances and returns a dictionary:
+Edit [get_line_geometry/src/main.py](get_line_geometry/src/main.py).
+The runner registers `analyse(model, ifc_type)` separately for beams and columns
+using `functools.partial`. Registration stores callables; it must not execute
+them or open a model at import time. Each Python module imports the dependencies
+it uses; imports in the runner are not shared with the analysis.
+
+The analysis returns JSON-compatible coordinate lists:
 
 ```json
-{"window_count": 12}
+{"element_centers": [[0, 0, 5]], "element_starts": [[0, 0, 0]], "element_ends": [[0, 0, 10]]}
 ```
 
-Zero means that the opened model contains no `IfcWindow` instances; it does not
-prove that a building has no physical windows. The example makes no compliance
-assessment. Missing files, unreadable IFCs and execution failures are errors,
-not substitute results.
+Empty lists mean no geometry was extracted for that IFC type. Elements whose
+geometry cannot be processed are reported in the terminal and skipped; review
+these messages before relying on the output. The example makes no compliance
+assessment. Missing files and unreadable IFCs are errors, not substitute results.
 
 The function receives a real IfcOpenShell model, so normal IFC interrogation
 works. Do not modify the supplied model unless explicitly agreed. Return
@@ -94,8 +98,10 @@ the course example; this starter does not add a separate licence.
 ## Reuse the function
 
 With the A4 folder on the Python import path, another script can import
-`from window_count.src.main import analyse` and call `analyse(model)`. Importing it does not load a
-model or write files. The runner is only the local entry point.
+`from get_line_geometry.src.main import analyse` and call
+`analyse(model, "IfcBeam")`. The underlying `get_line_geometry(model, ifc_type)`
+still returns three NumPy arrays for reuse. Importing the module does not load
+a model or write files. The runner is only the local entry point.
 
 ## Add another analysis
 
@@ -106,30 +112,37 @@ Keep the model unchanged so one analysis does not affect another.
 A4/
   settings.py
   runall.py
-  window_count/
+  get_line_geometry/
     __init__.py
     src/
       __init__.py
       main.py
+  beam_line_geometry/
+    results/
+      run-.../
+        result.json
+  column_line_geometry/
     results/
       run-.../
         result.json
 ```
 
-Copy `window_count` to another clearly named folder (without copying its results)
+Copy `get_line_geometry` to another clearly named folder (without copying its results)
 and adapt its `src/main.py`. Import the new callable in `runall.py` and add its
 folder name to `ANALYSES`, for example:
 
 ```python
 from door_count.src.main import analyse as count_doors
+from functools import partial
 
 ANALYSES = {
-    "window_count": count_windows,
+    "beam_line_geometry": partial(analyse, ifc_type="IfcBeam"),
+    "column_line_geometry": partial(analyse, ifc_type="IfcColumn"),
     "door_count": count_doors,
 }
 ```
 
-Keep the existing window import as well. Each registered analysis receives its
+Keep the existing geometry import as well. Each registered analysis receives its
 own results folder. The runner stops with an error if an analysis fails;
 earlier successful outputs remain, so a partially completed run is not an
 all-analysis success. Analyses are independent here: ordering in this dictionary
@@ -143,6 +156,6 @@ From this folder:
 .\.venv\Scripts\python.exe -m unittest discover -s tests
 ```
 
-The tests create a tiny IFC, run the example twice, check separate analysis
-outputs and check import-safe reuse.
+The tests create tiny IFCs, check beam geometry and empty results, run the example
+twice, check separate analysis outputs and check import-safe reuse.
 Extend or replace the example test when you change the analysis.

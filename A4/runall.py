@@ -2,18 +2,16 @@ import argparse
 import json
 import tempfile
 from datetime import datetime, timezone
+from functools import partial
 from pathlib import Path
 
-from get_line_geometry.src.main import get_line_geometry
+from get_line_geometry.src.main import analyse
 from settings import MODEL_PATH
 
-import ifcopenshell
-import ifcopenshell.geom
-import ifcopenshell.util.shape
-import numpy as np
-model = ifcopenshell.open(str(MODEL_PATH))
-ANALYSES = {"beam_line_geometry": get_line_geometry(model, 'IfcBeam'), "column_line_geometry": get_line_geometry(model, 'IfcColumn')}
-
+ANALYSES = {
+    "beam_line_geometry": partial(analyse, ifc_type="IfcBeam"),
+    "column_line_geometry": partial(analyse, ifc_type="IfcColumn"),
+}
 
 
 def save_result(result, results_dir):

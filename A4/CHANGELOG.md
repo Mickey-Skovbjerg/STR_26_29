@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-30
+
+- Imported geometry dependencies in the analysis module itself.
+- Registered beam and column analyses as callables, loading the model only
+  when the runner executes.
+- Added a JSON-compatible analysis wrapper; `get_line_geometry` still returns
+  NumPy arrays for reuse.
+
 ## 2026-11-16
 
 - Grouped each analysis's source and results in its own top-level folder:

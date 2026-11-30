@@ -1,3 +1,17 @@
+import ifcopenshell.geom
+import ifcopenshell.util.shape
+import numpy as np
+
+
+def analyse(model, ifc_type):
+    centers, starts, ends = get_line_geometry(model, ifc_type)
+    return {
+        "element_centers": centers.tolist(),
+        "element_starts": starts.tolist(),
+        "element_ends": ends.tolist(),
+    }
+
+
 def get_line_geometry(model, ifc_type):
     """Input:\n
     model: The ifc model\n
