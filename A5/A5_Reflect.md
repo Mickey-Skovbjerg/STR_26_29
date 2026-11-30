@@ -5,15 +5,17 @@
 
 ## Introduction
 
+This is the reflection of the individual group members of group 29. The reflection is based on the course and the associated assignments. 
+
 [Short intro to the project reflection: what the project is, what the group built, and how the reflections below tie the assignments together.]
 
 ### Group members
 
-| Member | Concept / focus | Section |
+| Member | Studentnumber | Section |
 | --- | --- | --- |
-| [Name 1] | [concept] | [Reflection 1](#reflection-1-name-1) |
-| [Name 2] | [concept] | [Reflection 2](#reflection-2-name-2) |
-| [Name 3] | [concept] | [Reflection 3](#reflection-3-name-3) |
+| Rasmus | s223669 | [Reflection 1](#reflection-1-name-1) |
+| [Name 2] | [Studentnumber] | [Reflection 2](#reflection-2-name-2) |
+| [Name 3] | [Studentnumber] | [Reflection 3](#reflection-3-name-3) |
 
 ---
 
