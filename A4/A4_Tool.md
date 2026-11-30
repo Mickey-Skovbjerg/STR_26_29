@@ -1,6 +1,12 @@
 
 <p align="center"> <img src="images/cover.png" alt="A4: Tool - 41934 Advanced Building Information Modeling (BIM) - Automatic Naming of Structural Elements from IFC Models Using a Gridline Convention" width="600"> </p>
 
+# Tool
+
+The tool is used to find the beam and column geometry from an IFC file. The function takes as input, the ifc model `model`, and the `ifc_type`, that can be either `IfcBeam` or `IfcColumn`. The outputs are the `element_centers`, `element_starts` and `element_ends`, which are [x, y, z] coordinates in the global coordinate system.
+
+
+
 # Introduction
 
 Structural engineers need a name for every structural element in a
@@ -138,7 +144,7 @@ raw geometry consists of these vertices, which have global coordinates.
 The goal is to use those vertices and their global coordinates, to
 extract the line geometry of each beam or column in the IFC model.
 
-The function takes the `model` and `ifc_type`
+The function takes the `model` and `ifc_type`. It then finds the elements on that type, and then for each element it finds the shape and extracts the vertices. By a singular value decomposition, the main direction of the beam is found `v[0]`. The centers are saved in `element_centers`, and the start and end points are saved in `element_starts` and `element_ends` respectively as the minimum and maximum projection of the points minus the center. These are then returned from the function.
 
 ```python
 # Get line geometry function
