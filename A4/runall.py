@@ -11,8 +11,9 @@ import ifcopenshell
 import ifcopenshell.geom
 import ifcopenshell.util.shape
 import numpy as np
+model = ifcopenshell.open(str(MODEL_PATH))
+ANALYSES = {"beam_line_geometry": get_line_geometry(model, 'IfcBeam'), "column_line_geometry": get_line_geometry(model, 'IfcColumn')}
 
-ANALYSES = {"beam_line_geometry": get_line_geometry(MODEL_PATH, 'IfcBeam'), "column_line_geometry": get_line_geometry(MODEL_PATH, 'IfcColumn')}
 
 
 def save_result(result, results_dir):
