@@ -1,5 +1,5 @@
 # STR_26_29
-This repository contains the work of Group 29 in course 41934 Advanced Building Information Modeling (2026). It consists of five assignments that together form a single project, including a tool that helps structural engineers name structural elements and their associated calculation files during vertical load distribution. Names are generated automatically from each element's gridline position, type, and material.
+This repository contains the work of Group 29 in course 41934 Advanced Building Information Modeling (2026). It consists of five assignments that together form a single project, including a tool that helps structural engineers name structural elements and their associated calculation files during vertical load distribution. Names are generated automatically from each element's gridline position, type, and material extracted from an IFC-model.
 
 ## [A1: Forensic BIM](./A1)
 In the first assignment, we became familiar with the core concepts of OpenBIM. The assignment describes our focus area, the issue we identified, and a possible solution.
