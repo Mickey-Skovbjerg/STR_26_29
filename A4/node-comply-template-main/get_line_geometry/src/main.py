@@ -7,7 +7,10 @@ def get_line_geometry(model, ifc_type):
     element_starts: (x, y, z)-coordinates at the start of the element\n
     element_ends: (x, y, z)-coordinates at the end of the element\n
     """
+    import ifcopenshell
+    import numpy as np
     # Load IFC settings and extract elements
+   
     settings = ifcopenshell.geom.settings()
     elements = model.by_type(ifc_type)
     # Initialize arrays
